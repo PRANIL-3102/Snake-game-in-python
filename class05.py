@@ -24,6 +24,8 @@ else:
 #Building Grading System.
 Name = input("Enter your name: ")
 marks = int(input("Enter your marks: "))
+if marks < 0 or marks > 100:
+    print("Invalid marks entered. Please enter marks between 0 and 100.")
 if marks >= 90:
     print(Name + ", Excellent!")
 elif marks >= 80:
@@ -34,5 +36,3 @@ elif marks >= 60:
     print(Name + ", Average!")
 else:
     print(Name + ", Poor!")
-if marks < 0 or marks > 100:
-    print("Invalid marks entered. Please enter marks between 0 and 100.")
