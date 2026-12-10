@@ -20,3 +20,19 @@ elif z > 5:
     print("z is greater than 5 but less than or equal to 10")
 else:
     print("z is less than or equal to 5")
+
+#Building Grading System.
+Name = input("Enter your name: ")
+marks = int(input("Enter your marks: "))
+if marks >= 90:
+    print(Name + ", Excellent!")
+elif marks >= 80:
+    print(Name + ", Very Good!")
+elif marks >= 70:
+    print(Name + ", Good!")
+elif marks >= 60:
+    print(Name + ", Average!")
+else:
+    print(Name + ", Poor!")
+if marks < 0 or marks > 100:
+    print("Invalid marks entered. Please enter marks between 0 and 100.")
