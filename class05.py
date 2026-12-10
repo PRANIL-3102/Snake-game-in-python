@@ -36,3 +36,14 @@ elif marks >= 60:
     print(Name + ", Average!")
 else:
     print(Name + ", Poor!")
+
+#Logical Operators
+#And Operator
+age = 20
+print(age >= 18 and age <= 30)
+#Or Operator
+marks = 105
+print(marks < 0 or marks > 100)
+#Not Operator
+is_raining = False
+print(not is_raining)
