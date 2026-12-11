@@ -47,3 +47,13 @@ print(marks < 0 or marks > 100)
 #Not Operator
 is_raining = False
 print(not is_raining)
+
+#Write a program for a simple  login system.
+username = "admin"
+password = "password123"
+input_username = input("Enter your username: ")
+input_password = input("Enter your password: ")
+if input_username == username and input_password == password:
+    print("Login successful!")
+else:
+    print("Invalid username or password.")
