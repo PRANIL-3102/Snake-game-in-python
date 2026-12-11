@@ -53,3 +53,32 @@ print(numbers)
 #The reverse() method reverses the order of elements in a list.
 numbers.reverse()
 print(numbers)
+
+#Practice Exercise
+games = ["GTA V", "Minecraft", "COD", "Free Fire", "Counter Strike"]
+games.append("Valorant")
+games.insert(2, "Apex Legends")
+games.remove("COD")
+print(games)
+length_of_games = len(games)
+print("The length of the games list is:", length_of_games)
+
+
+#PART 3 ---- Modifying Elements in a List
+#You can modify elements in a list by accessing them using their index and assigning a new value
+games[0] = "FIFA 21"
+print(games)
+
+#Practice Exercise
+games = ["GTA V", "Minecraft", "COD", "Free Fire"]
+games[2] = "Call of Duty"
+games[3] = "PUBG"
+games.remove("GTA V")
+print(games)
+length_of_games = len(games)
+print("The length of the games list is:", length_of_games)
+
+
+#PART 4 ---- List Slicing
+#List slicing allows you to extract a portion of a list by specifying a range of indices.
+print(games[1:4])  # Output: ['Minecraft', 'Call of Duty', 'PUBG']
