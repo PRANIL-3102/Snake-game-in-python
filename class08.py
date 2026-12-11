@@ -32,3 +32,24 @@ print(games)
 #The insert() method adds an element at a specified position in a list.
 games.insert(1, "Free Fire")
 print(games)
+
+#3. Remove Method
+#The remove() method removes the first occurrence of a specified element from a list.
+games.remove("Minecraft")
+print(games)
+
+#4. Pop Method
+#The pop() method removes and returns the last element from a list.
+last_game = games.pop()
+print(last_game)
+
+#5. Sort Method
+#The sort() method sorts the elements of a list in ascending order.
+numbers = [40, 10, 30, 20, 50]
+numbers.sort()
+print(numbers)
+
+#6. Reverse Method
+#The reverse() method reverses the order of elements in a list.
+numbers.reverse()
+print(numbers)
