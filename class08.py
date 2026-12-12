@@ -10,7 +10,7 @@ print(classroom[1])  # Output: Science
 print(classroom[2])  # Output: History
 print(classroom[3])  # Output: English
 
-#Create a list of containing five of your favourite games and print the entire list.
+#Create a list of containing five of your favorite games and print the entire list.
 favorite_games = ["Call Of Duty", "GTA V", "Cities Skyline II", "Free Fire", "Counter Strike"]
 print(favorite_games)
 
@@ -81,4 +81,13 @@ print("The length of the games list is:", length_of_games)
 
 #PART 4 ---- List Slicing
 #List slicing allows you to extract a portion of a list by specifying a range of indices.
-print(games[1:4])  # Output: ['Minecraft', 'Call of Duty', 'PUBG']
+games = ["GTA V", "Minecraft", "COD", "PUBG", "Valorant", "Apex"]
+print(games[1:4])
+print(games[:3])
+print(games[2:])
+
+#Practice Exercise
+#Create a list containing 8 games and print only the middle four games using slicing.
+games = ["GTA V", "Minecraft", "COD", "PUBG", "Valorant", "Apex", "FIFA 21", "Fortnite"]
+middle_games = games[2:6]
+print(middle_games)
