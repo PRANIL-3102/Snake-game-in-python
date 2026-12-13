@@ -16,3 +16,6 @@ print(len(numbers))
 #NEXT PART ---- SET OPERATIONS
 #Set operations include union, intersection, difference, and symmetric difference.
 #Union: The union of two sets is a set containing all unique elements from both sets.
+football_players = {"Messi", "Ronaldo", "Neymar", "Mbappe"}
+cricket_players = {"Virat Kohli", "Rohit Sharma", "MS Dhoni", "Neymar"}
+print(football_players | cricket_players)
