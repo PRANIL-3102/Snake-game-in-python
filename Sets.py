@@ -12,3 +12,7 @@ numbers.add(60)
 numbers.remove(30)
 print(numbers)
 print(len(numbers))
+
+#NEXT PART ---- SET OPERATIONS
+#Set operations include union, intersection, difference, and symmetric difference.
+#Union: The union of two sets is a set containing all unique elements from both sets.
