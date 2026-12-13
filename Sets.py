@@ -4,3 +4,11 @@
 numbers = {10, 20, 30, 40, 50}
 print(numbers)
 print(type(numbers))
+#Create a set containing these numbers: 10, 20, 30, 40, 10, 20, 50. then
+#print the set , add 60, remove 30, print the final set. Print the total number of elements.
+numbers = {10, 20, 30, 40, 10, 20, 50}
+print(numbers)
+numbers.add(60)
+numbers.remove(30)
+print(numbers)
+print(len(numbers))
