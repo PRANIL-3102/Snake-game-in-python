@@ -19,3 +19,6 @@ print(len(numbers))
 football_players = {"Messi", "Ronaldo", "Neymar", "Mbappe"}
 cricket_players = {"Virat Kohli", "Rohit Sharma", "MS Dhoni", "Neymar"}
 print(football_players | cricket_players)
+
+#Intersection: The intersection of two sets is a set containing only the elements that are common to both sets.
+print(football_players & cricket_players)
