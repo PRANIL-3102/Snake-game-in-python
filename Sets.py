@@ -22,3 +22,20 @@ print(football_players | cricket_players)
 
 #Intersection: The intersection of two sets is a set containing only the elements that are common to both sets.
 print(football_players & cricket_players)
+
+#Difference: The difference of two sets is a set containing the elements that are in the first set but not in the second set.
+print(football_players - cricket_players)
+
+#Practice: Write a program using these given sets.
+frontend = {"HTML", "CSS", "JavaScript", "React"}
+backend = {"Python", "Java", "Node.js", "JavaScript"}
+
+# Union of frontend and backend
+print("Union:", frontend | backend)
+
+# Intersection of frontend and backend
+print("Intersection:", frontend & backend)
+
+# Difference of frontend and backend
+print("Difference:", frontend - backend)
+print("Difference:", backend - frontend)
