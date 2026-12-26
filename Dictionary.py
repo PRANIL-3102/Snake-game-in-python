@@ -6,3 +6,4 @@ student = {
     "university": "Brainware University"
 }
 print(student)
+# We use curly brackets {} to create dictionaries.
