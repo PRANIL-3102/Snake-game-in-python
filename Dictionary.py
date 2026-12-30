@@ -55,3 +55,7 @@ laptop = {
 }
 print(laptop["brand"])
 laptop["ram"] = "32GB"
+laptop["GPU"] = "RTX 2050"
+laptop.pop("storage")
+for key, value in laptop.items():
+    print(key,":" , value)
