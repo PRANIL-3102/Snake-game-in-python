@@ -54,3 +54,4 @@ laptop = {
     "processor": "Intel Core i5"
 }
 print(laptop["brand"])
+laptop["ram"] = "32GB"
