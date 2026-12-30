@@ -27,3 +27,25 @@ student.pop("course")
 student.popitem()
 #clear() method empties the dictionary.
 student.clear()
+
+#Q1. Predict the output of the following code snippet:
+student = {
+    "name": "Pranil",
+    "age": 21,
+    "age": 22
+}
+print(student["age"])
+
+#Q2. Predict the output of the following code snippet:
+games = {
+    "game1": "GTA V",
+    "game2": "Minecraft"
+}
+games["game3"] = "Valorant"
+games["game1"] = "PUBG"
+print(len(games))
+
+#Create a Dictionary named laptop containing:brand, model, ram, storage, processor.
+laptop = {
+    "Brand":""
+}
