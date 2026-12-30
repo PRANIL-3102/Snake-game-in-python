@@ -47,5 +47,10 @@ print(len(games))
 
 #Create a Dictionary named laptop containing:brand, model, ram, storage, processor.
 laptop = {
-    "Brand":""
+    "brand": "HP",
+    "model": "Victus",
+    "ram": "16GB",
+    "storage": "512GB SSD",
+    "processor": "Intel Core i5"
 }
+print(laptop["brand"])
