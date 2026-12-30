@@ -13,3 +13,11 @@ print(student["age"])
 print(student["university"])
 #We can also use the get() method to access the items.
 print(student.get("course"))
+#Let's add a new item to the dictionary by using a new index key and assigning a value to it.
+student["email"] = "pranil@example.com"
+#Let's update an existing key
+student["age"] = 22
+#Python automatically overwrites the existing value with the new value when we update an existing key.
+
+#Removing items from a dictionary can be done using the pop() method, which removes the item with the specified key name.
+#Three methods to remove items from a dictionary are pop(), popitem(), and del keyword.
