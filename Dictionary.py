@@ -21,3 +21,9 @@ student["age"] = 22
 
 #Removing items from a dictionary can be done using the pop() method, which removes the item with the specified key name.
 #Three methods to remove items from a dictionary are pop(), popitem(), and del keyword.
+#pop() method removes the item with the specified key name.
+student.pop("course")
+#popitem() method removes the last inserted item (in versions before Python 3.7, it removes an arbitrary item).
+student.popitem()
+#clear() method empties the dictionary.
+student.clear()
